@@ -2,49 +2,13 @@
 
 **[https://hongyuchern.github.io/AI-Bench/](https://hongyuchern.github.io/AI-Bench/)** · [English dashboard](https://hongyuchern.github.io/AI-Bench/en/)
 
-### Benchmark preview in English
+### Benchmark overview
 
-Click a chart to see all archived scores, test settings, and sources for that benchmark.
+[![English dashboard with nine benchmark charts](readme/en/overview.jpg)](https://hongyuchern.github.io/AI-Bench/en/)
 
-<table>
-  <tr>
-    <td><a href="https://hongyuchern.github.io/AI-Bench/en/benchmarks/gpqa-diamond/"><img src="readme/en/gpqa-diamond.jpg" alt="GPQA Diamond score chart" width="403"></a></td>
-    <td><a href="https://hongyuchern.github.io/AI-Bench/en/benchmarks/simpleqa-verified/"><img src="readme/en/simpleqa-verified.jpg" alt="SimpleQA Verified score chart" width="403"></a></td>
-    <td><a href="https://hongyuchern.github.io/AI-Bench/en/benchmarks/frontiermath/"><img src="readme/en/frontiermath.jpg" alt="FrontierMath score chart" width="403"></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://hongyuchern.github.io/AI-Bench/en/benchmarks/frontiercs/"><img src="readme/en/frontiercs.jpg" alt="FrontierCS 2 score chart" width="403"></a></td>
-    <td><a href="https://hongyuchern.github.io/AI-Bench/en/benchmarks/swe-atlas/"><img src="readme/en/swe-atlas.jpg" alt="SWE Atlas score chart" width="403"></a></td>
-    <td><a href="https://hongyuchern.github.io/AI-Bench/en/benchmarks/terminal-bench/"><img src="readme/en/terminal-bench.jpg" alt="Terminal-Bench score chart" width="403"></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://hongyuchern.github.io/AI-Bench/en/benchmarks/riemannbench/"><img src="readme/en/riemannbench.jpg" alt="RiemannBench score chart" width="403"></a></td>
-    <td><a href="https://hongyuchern.github.io/AI-Bench/en/benchmarks/vals-index/"><img src="readme/en/vals-index.jpg" alt="Vals Index score chart" width="403"></a></td>
-    <td><a href="https://hongyuchern.github.io/AI-Bench/en/benchmarks/livebench/"><img src="readme/en/livebench.jpg" alt="LiveBench score chart" width="403"></a></td>
-  </tr>
-</table>
+### 评测总览
 
-### 中文评测预览
-
-点击任意图表，查看该项评测已收录的完整成绩、测试条件和出处。
-
-<table>
-  <tr>
-    <td><a href="https://hongyuchern.github.io/AI-Bench/benchmarks/gpqa-diamond/"><img src="readme/zh/gpqa-diamond.jpg" alt="GPQA Diamond 成绩图表" width="403"></a></td>
-    <td><a href="https://hongyuchern.github.io/AI-Bench/benchmarks/simpleqa-verified/"><img src="readme/zh/simpleqa-verified.jpg" alt="SimpleQA Verified 成绩图表" width="403"></a></td>
-    <td><a href="https://hongyuchern.github.io/AI-Bench/benchmarks/frontiermath/"><img src="readme/zh/frontiermath.jpg" alt="FrontierMath 成绩图表" width="403"></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://hongyuchern.github.io/AI-Bench/benchmarks/frontiercs/"><img src="readme/zh/frontiercs.jpg" alt="FrontierCS 2 成绩图表" width="403"></a></td>
-    <td><a href="https://hongyuchern.github.io/AI-Bench/benchmarks/swe-atlas/"><img src="readme/zh/swe-atlas.jpg" alt="SWE Atlas 成绩图表" width="403"></a></td>
-    <td><a href="https://hongyuchern.github.io/AI-Bench/benchmarks/terminal-bench/"><img src="readme/zh/terminal-bench.jpg" alt="Terminal-Bench 成绩图表" width="403"></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://hongyuchern.github.io/AI-Bench/benchmarks/riemannbench/"><img src="readme/zh/riemannbench.jpg" alt="RiemannBench 成绩图表" width="403"></a></td>
-    <td><a href="https://hongyuchern.github.io/AI-Bench/benchmarks/vals-index/"><img src="readme/zh/vals-index.jpg" alt="Vals Index 成绩图表" width="403"></a></td>
-    <td><a href="https://hongyuchern.github.io/AI-Bench/benchmarks/livebench/"><img src="readme/zh/livebench.jpg" alt="LiveBench 成绩图表" width="403"></a></td>
-  </tr>
-</table>
+[![中文版评测看板，含九项评测成绩图表](readme/zh/overview.jpg)](https://hongyuchern.github.io/AI-Bench/)
 
 在同一项评测里横向比较各家 AI 模型。成绩来自厂商发布、独立机构和评测主办方，每条记录都可以追溯到原始来源。
 
