@@ -1,4 +1,4 @@
-# 群星-评测 · Stellar Evals
+# 群星-评测统计 · Stellar Evals
 
 汇总 AI 模型发布时公开披露的评测、分数、测试条件与官方出处。
 
