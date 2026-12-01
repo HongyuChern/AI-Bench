@@ -1,4 +1,4 @@
-# 群星-评测统计 · Stellar Evals
+# 群星 · AI 大模型评测 · Stellar Evals
 
 **[https://hongyuchern.github.io/AI-Bench/](https://hongyuchern.github.io/AI-Bench/)** · [English dashboard](https://hongyuchern.github.io/AI-Bench/en/)
 
