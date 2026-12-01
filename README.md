@@ -1,7 +1,11 @@
 # 群星-评测统计 · Stellar Evals
 
-汇总 AI 模型发布时公开披露的评测、分数、测试条件与官方出处。
+**[https://hongyuchern.github.io/AI-Bench/](https://hongyuchern.github.io/AI-Bench/)** · [English dashboard](https://hongyuchern.github.io/AI-Bench/en/)
 
-An archive of AI model benchmark scores, test settings, and official release sources.
+在同一项评测里横向比较各家 AI 模型。成绩来自厂商发布、独立机构和评测主办方，每条记录都可以追溯到原始来源。
 
-[中文版](https://hongyuchern.github.io/AI-Bench/) · [English](https://hongyuchern.github.io/AI-Bench/en/)
+- 首页可**多选厂商和领域**，直接比较各评测最新已收录版本的成绩。
+- 详情页解释**评测测什么**，可以并排查看多个版本，再点开成绩核对测试条件和出处。[评测目录](https://hongyuchern.github.io/AI-Bench/catalog/)
+- 补充查看有公开记录的**评测耗时、Token 用量和 API 价格**。[速度与成本](https://hongyuchern.github.io/AI-Bench/efficiency/)
+
+Compare AI models on the same benchmark. Filter by provider and category, compare test variants, and trace each score to its reported settings and source.
